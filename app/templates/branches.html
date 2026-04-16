@@ -1,0 +1,14 @@
+{% extends 'base.html' %}
+
+{% block content %}
+<h2>Our Branches 🏢</h2>
+
+{% for i in data %}
+<div class="card">
+    <h3>{{ i.name }}</h3>
+    <p>Location: {{ i.location }}</p>
+    <p>Contact: {{ i.contact }}</p>
+</div>
+{% endfor %}
+
+{% endblock %}

@@ -1,0 +1,24 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h1 class="title">💄 Beauty Store</h1>
+
+{% for category, items in categories.items %}
+    <h2 class="category">{{ category }}</h2>
+
+    <div class="product-container">
+        {% for product in items %}
+        <div class="card">
+            <h3>{{ product.name }}</h3>
+            <p>₹{{ product.price }}</p>
+
+            <a href="{% url 'buy_product' product.name %}">
+                <button>Buy Now</button>
+            </a>
+        </div>
+        {% endfor %}
+    </div>
+{% endfor %}
+
+{% endblock %}

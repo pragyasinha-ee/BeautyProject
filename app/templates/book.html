@@ -1,0 +1,37 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 style="text-align:center;">Book Service 💅</h2>
+
+<div style="text-align:center;">
+
+{% if error %}
+<p style="color:red;">{{ error }}</p>
+{% endif %}
+
+<form method="POST">
+    {% csrf_token %}
+
+    <input type="text" name="name" placeholder="Your Name"><br><br>
+
+    <select name="service">
+        <option value="">Select Service</option>
+        <option>Hair Care & Styling</option>
+        <option>Skin & Face Treatments</option>
+        <option>Hands & Feet Care</option>
+        <option>Makeup Services</option>
+        <option>Spa & Relaxation</option>
+    </select><br><br>
+
+    <input type="date" name="date"><br><br>
+
+    <input type="text" name="phone" placeholder="Phone Number"><br><br>
+
+    <button type="submit">Confirm Booking</button>
+
+</form>
+
+</div>
+
+{% endblock %}

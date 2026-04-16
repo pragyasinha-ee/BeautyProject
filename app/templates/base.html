@@ -1,0 +1,29 @@
+{% load static %}
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Beauty Salon</title>
+    <link rel="stylesheet" href="{% static 'style.css' %}">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <h2>Beauty Salon</h2>
+    <div>
+        <a href="/">Home</a>
+        <a href="/services/">Services</a>
+        <a href="/products/">Products</a>
+        <a href="/booking/">Booking</a>
+    </div>
+</div>
+
+{% block content %}{% endblock %}
+
+<!-- Footer -->
+<div class="footer">
+    <p>© 2026 Beauty Salon | All Rights Reserved</p>
+</div>
+
+</body>
+</html>

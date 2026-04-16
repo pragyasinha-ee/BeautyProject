@@ -1,0 +1,19 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<h2 style="text-align:center; color:green;">
+    🎉 Order Placed Successfully!
+</h2>
+
+<p style="text-align:center;">
+    You ordered: <b>{{ product }}</b>
+</p>
+
+<div style="text-align:center;">
+    <a href="/products/">
+        <button>Back to Products</button>
+    </a>
+</div>
+
+{% endblock %}
